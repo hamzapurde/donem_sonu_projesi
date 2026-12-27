@@ -1,0 +1,4 @@
+program
+*.o
+.DS_Store
+*.dSYM/
