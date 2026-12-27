@@ -9,3 +9,5 @@ Algoritma ve Programlamaya Giriş Dersi Dönem Sonu Projesi
 60 daireli bir apartmanda düzenlenen bayramlaşma toplantısına
 hiçbir üyesi katılmayan dairelerin tespit edilmesi ve bu
 dairelerin numaralarının bir metin dosyasına kaydedilmesi amaçlanmaktadır.
+
+Hamza Purde 26181617012
